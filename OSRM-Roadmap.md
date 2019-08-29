@@ -23,3 +23,6 @@
 ## Backlog
 - Evaluate the strategy of build EV friendly routing with OSRM(To be grooming)
 - Evaluate the strategy of map making using matcher service(To be grooming)
+
+## Meeting Memo
+- [05092019](https://github.com/Telenav/osrm-backend/issues/59)
