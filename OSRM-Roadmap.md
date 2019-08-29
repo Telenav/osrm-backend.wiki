@@ -10,7 +10,7 @@
 - [19Q2 ~ 19Q4] Use container(etc: docker) and orchestration tool(etc: kubernetes) to automatic deploy OSRM solution(Including binary, data, live traffic solution), [deployment pipeline](https://github.com/Telenav/osrm-backend/blob/master-telenav/docs/design/osrm-with-telenav-traffic.md#release-and-deployment-pipeline)
 
 ## Future
-- [19Q4 ~ ] Evaluate OSRM's route result(To be grooming)
+- [19Q3 ~ ] Evaluate OSRM's route result(To be grooming)
 
 - [19Q4 ~ ] Provide direction/matching/tile service for Telenav besides table service
 
