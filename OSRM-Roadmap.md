@@ -1,6 +1,7 @@
 To be done
 
 ## Happening now
+- [19Q3 ~ 19Q4] Optimize OSRM live traffic update.  More info: [problem description](https://github.com/Telenav/osrm-backend/issues/30), [Project dashboard](https://github.com/Telenav/osrm-backend/projects/3), [User story mapping](https://github.com/Telenav/osrm-backend/issues/30#issuecomment-517485200)
 
 ## Next Step
 
