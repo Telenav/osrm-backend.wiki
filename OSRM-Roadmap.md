@@ -1,11 +1,11 @@
 - OSRM Roadmap
-   - [Happening now](#happening-now)
+   - [Current stage](#current_stage)
    - [Next step](#next-step)
    - [Milestones in the past](#milestones-in-the-past)
    - [Backlog](#backlog)
    - [Meeting memo](#Meeting-Memo)
 
-## Happening now
+## Current stage
 - [19Q3 ~ 19Q4] Optimize OSRM live traffic update.  More info: [problem description](https://github.com/Telenav/osrm-backend/issues/30), [Project dashboard](https://github.com/Telenav/osrm-backend/projects/3), [User story mapping](https://github.com/Telenav/osrm-backend/issues/30#issuecomment-517485200)
 - [19Q2 ~ 19Q4] Use container(etc: docker) and orchestration tool(etc: kubernetes) to automatic deploy OSRM solution(Including binary, data, live traffic solution)
 
