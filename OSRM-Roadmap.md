@@ -6,8 +6,11 @@ To be done
 
 ## Backlog
 
-## Milestone in the past
-
+## Milestones in the past
+- [19Q1 ~ 19Q2] Enable OSRM based on professional data, more info: [link](https://github.com/Telenav/osrm-backend/projects/2) 
+- [18Q4 ~ 19Q1] Enable table service for Telenav's internal team 
+- [18Q4 ~ 19Q1] Research on important functionality in Vahalla([main page](https://github.com/Telenav/open-source-spec/tree/master/valhalla)).  Research on important features like: [Tile format](https://github.com/Telenav/open-source-spec/blob/master/valhalla/doc/valhalla-tile-general.md), [routing algorithm](https://github.com/Telenav/open-source-spec/blob/master/valhalla/doc/valhalla-routing.md), [matching service](https://github.com/Telenav/open-source-spec/blob/master/valhalla/doc/valhalla-mapmatching.md), etc
+- [18Q3 ~ 19Q2] Research on important functionality in OSRM([main page](https://github.com/Telenav/open-source-spec/tree/master/osrm), [discussions](https://github.com/Telenav/open-source-spec/blob/master/routing_basic/resource/presentations/20190410_open_source_solution_for_Navigation.pptx)).  Research on important features like: [graph representation](https://github.com/Telenav/open-source-spec/blob/master/osrm/doc/understanding_osrm_graph_representation.md), [routing algorithm](https://github.com/Telenav/open-source-spec/blob/master/osrm/doc/bidirectional_dijkstra_in_osrm.md), [graph partition](https://github.com/Telenav/open-source-spec/blob/master/osrm/doc/osrm_partition.md), [customization](https://github.com/Telenav/open-source-spec/blob/master/osrm/doc/osrm_customization.md), [traffic update](https://github.com/Telenav/open-source-spec/blob/master/osrm/doc/osrm_traffic_update.md), [cost model](https://github.com/Telenav/open-source-spec/blob/master/osrm/doc/how_osrm_calculate_weight_and_duration.md), etc 
 - [18Q2 ~ 18Q3] Evaluate popular open source routing engine: [OSRM](https://github.com/Project-OSRM/osrm-backend), [Vahalla](https://github.com/valhalla), [Graphhooper](https://github.com/graphhopper/graphhopper), etc.  [Comparison Report](https://github.com/Telenav/open-source-spec/blob/master/osrm/doc/osrm-vs-valhalla.md)
 - [18Q1 ~ 18Q3] Research on latest routing strategy used in production.
          CRP([article](https://github.com/Telenav/open-source-spec/blob/master/routing_basic/doc/crp.md), [discussions](https://github.com/Telenav/open-source-spec/blob/master/routing_basic/resource/presentations/modern_routing_alg_09242018_reduced_size.pptx)), CCH, ATL, time dependent routing([article](https://github.com/Telenav/open-source-spec/blob/master/routing_basic/doc/time_dependent_routing.md))
