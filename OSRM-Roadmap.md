@@ -9,9 +9,11 @@ To be done
 
 - [19Q4 ~ ] Provide direction/matching/tile service for Telenav besides table service
 
-- [20Q1 ~ ] Enable historic speed for OSRM([Project dashboard]())
+- [20Q1 ~ ] Enable historic speed for OSRM([Project dashboard](https://github.com/Telenav/osrm-backend/projects/4))
 
 ## Backlog
+- Evaluate the strategy of build EV friendly routing with OSRM(To be grooming)
+- 
 
 ## Milestones in the past
 - [19Q2 ~ 19Q3] Enable live traffic with OSRM, more info: [Project dashboard](https://github.com/Telenav/osrm-backend/projects/2)
