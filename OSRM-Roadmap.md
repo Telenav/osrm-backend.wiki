@@ -1,22 +1,22 @@
 - OSRM Roadmap
-   - [Current stage](#current_stage)
-   - [Next step](#next-step)
-   - [Milestones in the past](#milestones-in-the-past)
+   - [Current](#current)
+   - [Future](#future)
+   - [Past](#past)
    - [Backlog](#backlog)
    - [Meeting memo](#Meeting-Memo)
 
-## Current stage
+## Current
 - [19Q3 ~ 19Q4] Optimize OSRM live traffic update.  More info: [problem description](https://github.com/Telenav/osrm-backend/issues/30#issuecomment-513318026), [Project dashboard](https://github.com/Telenav/osrm-backend/projects/3), [User story mapping](https://github.com/Telenav/osrm-backend/issues/30#issuecomment-517485200)
 - [19Q2 ~ 19Q4] Use container(etc: docker) and orchestration tool(etc: kubernetes) to automatic deploy OSRM solution(Including binary, data, live traffic solution), [deployment pipeline](https://github.com/Telenav/osrm-backend/blob/master-telenav/docs/design/osrm-with-telenav-traffic.md#release-and-deployment-pipeline)
 
-## Next Step
+## Future
 - [19Q4 ~ ] Evaluate OSRM's route result(To be grooming)
 
 - [19Q4 ~ ] Provide direction/matching/tile service for Telenav besides table service
 
 - [20Q1 ~ ] Enable historic speed for OSRM([Project dashboard](https://github.com/Telenav/osrm-backend/projects/4))
 
-## Milestones in the past
+## Past
 - [19Q2 ~ 19Q3] Enable live traffic with OSRM, more info: [Project dashboard](https://github.com/Telenav/osrm-backend/projects/2), [Design page](https://github.com/Telenav/osrm-backend/blob/master-telenav/docs/design/osrm-with-telenav-traffic.md), [OSRM Traffic Updater](https://github.com/Telenav/osrm-backend/tree/master-telenav/traffic_updater)
 - [19Q1 ~ 19Q2] Enable OSRM based on professional data, more info: [Project dashboard](https://github.com/Telenav/osrm-backend/projects/1) 
 - [18Q4 ~ 19Q1] Enable table service for Telenav's internal team 
