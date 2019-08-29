@@ -11,10 +11,6 @@ To be done
 
 - [20Q1 ~ ] Enable historic speed for OSRM([Project dashboard](https://github.com/Telenav/osrm-backend/projects/4))
 
-## Backlog
-- Evaluate the strategy of build EV friendly routing with OSRM(To be grooming)
-- 
-
 ## Milestones in the past
 - [19Q2 ~ 19Q3] Enable live traffic with OSRM, more info: [Project dashboard](https://github.com/Telenav/osrm-backend/projects/2)
 - [19Q1 ~ 19Q2] Enable OSRM based on professional data, more info: [Project dashboard](https://github.com/Telenav/osrm-backend/projects/4)(https://github.com/Telenav/osrm-backend/projects/1) 
@@ -26,3 +22,6 @@ To be done
          CRP([article](https://github.com/Telenav/open-source-spec/blob/master/routing_basic/doc/crp.md), [discussions](https://github.com/Telenav/open-source-spec/blob/master/routing_basic/resource/presentations/modern_routing_alg_09242018_reduced_size.pptx)), CCH, ATL, time dependent routing([article](https://github.com/Telenav/open-source-spec/blob/master/routing_basic/doc/time_dependent_routing.md))
 - [17Q4] Summarize routing strategy Telenav used in the past([link](https://github.com/Telenav/open-source-spec/blob/master/routing_basic/resource/presentations/route_preprocessing_overview_11302017.pptx)).  Identify the production scope needed in the future.
 
+## Backlog
+- Evaluate the strategy of build EV friendly routing with OSRM(To be grooming)
+- Evaluate the strategy of map making using matcher service(To be grooming)
