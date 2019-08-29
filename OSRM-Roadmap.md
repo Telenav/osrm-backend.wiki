@@ -2,14 +2,20 @@ To be done
 
 ## Happening now
 - [19Q3 ~ 19Q4] Optimize OSRM live traffic update.  More info: [problem description](https://github.com/Telenav/osrm-backend/issues/30), [Project dashboard](https://github.com/Telenav/osrm-backend/projects/3), [User story mapping](https://github.com/Telenav/osrm-backend/issues/30#issuecomment-517485200)
+- [19Q2 ~ 19Q4] Use container(etc: docker) and orchestration tool(etc: kubernetes) to automatic deploy OSRM solution(Including binary, data, live traffic solution)
 
 ## Next Step
+- [19Q4 ~ ] Evaluate OSRM's route result(To be grooming)
+
+- [19Q4 ~ ] Provide direction/matching/tile service for Telenav besides table service
+
+- [20Q1 ~ ] Enable historic speed for OSRM([Project dashboard]())
 
 ## Backlog
 
 ## Milestones in the past
 - [19Q2 ~ 19Q3] Enable live traffic with OSRM, more info: [Project dashboard](https://github.com/Telenav/osrm-backend/projects/2)
-- [19Q1 ~ 19Q2] Enable OSRM based on professional data, more info: [Project dashboard](https://github.com/Telenav/osrm-backend/projects/1) 
+- [19Q1 ~ 19Q2] Enable OSRM based on professional data, more info: [Project dashboard](https://github.com/Telenav/osrm-backend/projects/4)(https://github.com/Telenav/osrm-backend/projects/1) 
 - [18Q4 ~ 19Q1] Enable table service for Telenav's internal team 
 - [18Q4 ~ 19Q1] Research on important functionality in Vahalla([main page](https://github.com/Telenav/open-source-spec/tree/master/valhalla)).  Research on important features like: [Tile format](https://github.com/Telenav/open-source-spec/blob/master/valhalla/doc/valhalla-tile-general.md), [routing algorithm](https://github.com/Telenav/open-source-spec/blob/master/valhalla/doc/valhalla-routing.md), [matching service](https://github.com/Telenav/open-source-spec/blob/master/valhalla/doc/valhalla-mapmatching.md), etc
 - [18Q3 ~ 19Q2] Research on important functionality in OSRM([main page](https://github.com/Telenav/open-source-spec/tree/master/osrm), [discussions](https://github.com/Telenav/open-source-spec/blob/master/routing_basic/resource/presentations/20190410_open_source_solution_for_Navigation.pptx)).  Research on important features like: [graph representation](https://github.com/Telenav/open-source-spec/blob/master/osrm/doc/understanding_osrm_graph_representation.md), [routing algorithm](https://github.com/Telenav/open-source-spec/blob/master/osrm/doc/bidirectional_dijkstra_in_osrm.md), [graph partition](https://github.com/Telenav/open-source-spec/blob/master/osrm/doc/osrm_partition.md), [customization](https://github.com/Telenav/open-source-spec/blob/master/osrm/doc/osrm_customization.md), [traffic update](https://github.com/Telenav/open-source-spec/blob/master/osrm/doc/osrm_traffic_update.md), [cost model](https://github.com/Telenav/open-source-spec/blob/master/osrm/doc/how_osrm_calculate_weight_and_duration.md), etc 
