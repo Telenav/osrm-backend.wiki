@@ -9,8 +9,9 @@
 - [19Q2 ~ ] Evaluate OSRM's route quality & performance(To be grooming)
 - [19Q3 ~ ] Integrate OSRM's route & table in Telenav production(DirectionAdapter)
 - [19Q3 ~ ] Optimize OSRM with Telenav PBF(attributes compatiblity, data analysis) 
+- [19Q2 ~ ] Use container(etc: docker) and orchestration tool(etc: kubernetes) to automatic deploy OSRM solution(Including binary, data, live traffic solution), [deployment pipeline](https://github.com/Telenav/osrm-backend/blob/master-telenav/docs/design/osrm-with-telenav-traffic.md#release-and-deployment-pipeline)
 - [19Q3 ~ 19Q4] Optimize OSRM live traffic update.  More info: [problem description](https://github.com/Telenav/osrm-backend/issues/30#issuecomment-513318026), [project dashboard](https://github.com/Telenav/osrm-backend/projects/3), [user story mapping](https://github.com/Telenav/osrm-backend/issues/30#issuecomment-517485200)
-- [19Q2 ~ 19Q4] Use container(etc: docker) and orchestration tool(etc: kubernetes) to automatic deploy OSRM solution(Including binary, data, live traffic solution), [deployment pipeline](https://github.com/Telenav/osrm-backend/blob/master-telenav/docs/design/osrm-with-telenav-traffic.md#release-and-deployment-pipeline)
+
 
 ## Future
 - [19Q4 ~ ] Provide direction/matching/tile service for Telenav besides table service
