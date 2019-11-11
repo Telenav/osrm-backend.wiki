@@ -1,5 +1,9 @@
 # Contribution Guidelines
 
+## Pull Request Target Branch
+- `master-telenav`     
+(`master` will be kept to sync with [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend))
+
 ## C++ Coding Guidelines
 - [Project-OSRM/osrm-backend Coding Standards](https://github.com/Project-OSRM/osrm-backend/wiki/Coding-Standards)
 
