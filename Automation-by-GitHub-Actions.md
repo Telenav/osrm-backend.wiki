@@ -18,6 +18,7 @@ Refer to [Docker Image Tags Rule](#docker-image-tags-rule) and [Images on Docker
 |[Build Docker - osrm-backend](https://github.com/Telenav/osrm-backend/actions?query=workflow%3A%22Build+Docker+-+osrm-backend%22)|Build and publish `telenavmap/osrm-backend` docker image if anything changed on any branch.|     
 
 ## Release
+Automatically build and release docker images/binaries when create new release on [GitHub Release](https://github.com/Telenav/osrm-backend/releases) page.    
 
 | Action | Description | 
 | - | - |
