@@ -29,10 +29,10 @@ Refer to [Docker Image Tags Rule](#docker-image-tags-rule) and [Images on Docker
 
 # Docker Image Tags Rule
 - For [Build Docker - osrm-backend-dev](https://github.com/Telenav/osrm-backend/actions?query=workflow%3A%22Build+Docker+-+osrm-backend-dev%22) and [Build Docker - osrm-backend](https://github.com/Telenav/osrm-backend/actions?query=workflow%3A%22Build+Docker+-+osrm-backend%22),     
-  - `${BRANCH_NAME}-${GIT_SHA_FIRST_7}-${DATE}`: E.g., `telenavmap/osrm-backend-dev:action-osrm-backend-dev-f41a955-20200303`.
+  - `${BRANCH_BASENAME}-${GIT_SHA_FIRST_7}-${DATE}`: E.g., `telenavmap/osrm-backend-dev:action-osrm-backend-dev-f41a955-20200303`.
   - If it's triggered on `master`, the `latest` tag will also be updated.     
 - For [Release Docker - osrm-backend-dev](https://github.com/Telenav/osrm-backend/actions?query=workflow%3A%22Release+Docker+-+osrm-backend-dev%22) and [Release Docker - osrm-backend](https://github.com/Telenav/osrm-backend/actions?query=workflow%3A%22Release+Docker+-+osrm-backend%22),     
-  - `${GIT_TAG_WITHOUT_PREFIX}`: E.g., `osrm-backend-dev/v1.0` will generate `telenavmap/osrm-backend-dev:v1.0`.    
+  - `${GIT_TAG_BASENAME}`: E.g., `osrm-backend-dev/v1.0` will generate `telenavmap/osrm-backend-dev:v1.0`.    
   - The `latest` tag will always be updated for releases.    
 
 # Images on DockerHub
