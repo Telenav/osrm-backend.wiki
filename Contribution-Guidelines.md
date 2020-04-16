@@ -1,5 +1,4 @@
 - [Contribution Guidelines](#contribution-guidelines)
-  - [Pull Request Target Branch](#pull-request-target-branch)
   - [C++ Coding Guidelines](#c-coding-guidelines)
   - [Golang Coding Guidelines](#golang-coding-guidelines)
   - [Pull Request Guidelines](#pull-request-guidelines)
@@ -10,10 +9,6 @@
 
 
 # Contribution Guidelines
-
-## Pull Request Target Branch
-- `master`     
-(The `master-projectosrm` will be kept to sync with [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend))
 
 ## C++ Coding Guidelines
 - [Project-OSRM/osrm-backend Coding Standards](https://github.com/Project-OSRM/osrm-backend/wiki/Coding-Standards)
@@ -26,6 +21,9 @@
 - Follow suggestions in [Go Code Review Comments](https://github.com/golang/go/wiki/CodeReviewComments).    
 
 ## Pull Request Guidelines 
+- Target to `master`     
+(The `master-projectosrm` will be kept to sync with [Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend))
+- Follow [CHANGELOG](https://github.com/Telenav/osrm-backend/wiki/CHANGELOG)
 - [Project-OSRM/osrm-backend Code Review](https://github.com/Project-OSRM/osrm-backend/wiki/Code-Review)
 - [What to look for in a code review](https://google.github.io/eng-practices/review/reviewer/looking-for.html)    
 - Here is a general rule for your reference
