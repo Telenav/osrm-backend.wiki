@@ -59,6 +59,7 @@
 
 ## Git Branching Model
 - [A successful git branching model](https://nvie.com/posts/a-successful-git-branching-model/)
+- We're NOT using `develop` branch since a single `master` is good enough for us so far.     
 
 ## How to Report a Bug
 - The first aim of a bug report is to let the programmer see the failure with their own eyes. If you can't be with them to make it fail in front of them, give them detailed instructions so that they can make it fail for themselves.
